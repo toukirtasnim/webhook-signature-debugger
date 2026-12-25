@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local QA / publishing notes (not part of the repo)
+QA/
+SPEC.md
+
+# Captured webhook bodies may contain customer data; keep local
+/body.json
+/body-*.json
+/*.body

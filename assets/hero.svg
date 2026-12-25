@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Webhook signature verification failed? This tool tests Stripe, GitHub, Slack and Shopify signatures locally against the raw body and names the wrong input: re-serialised JSON, trailing newline, secret whitespace, stale timestamp">
+  <rect width="1200" height="520" rx="24" fill="#101828"/>
+  <text x="56" y="78" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">Webhook Signature Verification Failed?</text>
+  <text x="56" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#b8c4d8">Find which input is wrong — locally. Your secret never leaves your machine.</text>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600">
+    <rect x="56" y="156" width="300" height="46" rx="10" fill="#1d2b45"/><text x="76" y="186" fill="#e6edf7">Raw body file</text>
+    <rect x="56" y="214" width="300" height="46" rx="10" fill="#1d2b45"/><text x="76" y="244" fill="#e6edf7">Signature header</text>
+    <rect x="56" y="272" width="300" height="46" rx="10" fill="#1d2b45"/><text x="76" y="302" fill="#e6edf7">Secret (env var only)</text>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#8fa1bd">
+    <text x="56" y="360">Stripe · GitHub · Slack · Shopify · generic</text>
+    <text x="56" y="390">Python standard library only · no install · no network</text>
+  </g>
+
+  <path d="M372 260 H452" stroke="#5b7bb4" stroke-width="4" marker-end="url(#arrow)"/>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#5b7bb4"/></marker></defs>
+
+  <rect x="472" y="156" width="672" height="104" rx="14" fill="#123524"/>
+  <text x="500" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#7ee2a8">VERIFIED</text>
+  <text x="500" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#c9e8d4">signature matches the raw body, timestamp in tolerance</text>
+
+  <rect x="472" y="284" width="672" height="164" rx="14" fill="#3a2a12"/>
+  <text x="500" y="326" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#f5c86b">MISMATCH — diagnosed</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#ecdcbc">
+    <text x="500" y="362">re-serialised JSON · trailing newline · BOM · CRLF</text>
+    <text x="500" y="392">secret whitespace · missing whsec_ · stale timestamp</text>
+    <text x="500" y="422">…with the exact fix, or a plain "no variant matched"</text>
+  </g>
+</svg>
